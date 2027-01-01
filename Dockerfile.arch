@@ -1,4 +1,4 @@
-FROM archlinux:base-20261122.0.629543
+FROM archlinux:base-20261227.0.654923
 
 RUN pacman -Syu --noconfirm \
  && pacman -S --noconfirm \
